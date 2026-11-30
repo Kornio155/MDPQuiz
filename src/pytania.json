@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Jaki jest ogólnopolski numer alarmowy obowiązujący na terenie całej Unii Europejskiej?",
+    "options": {
+      "a": "998",
+      "b": "999",
+      "c": "112",
+      "d": "997"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "question": "Kto jest patronem strażaków, którego święto obchodzimy 4 maja?",
+    "options": {
+      "a": "Św. Krzysztof",
+      "b": "Św. Florian",
+      "c": "Św. Jerzy",
+      "d": "Św. Jan Nepomucen"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "question": "Do gaszenia jakiej grupy pożarów przeznaczona jest gaśnica oznaczona literą B?",
+    "options": {
+      "a": "Ciał stałych (np. drewno, papier)",
+      "b": "Cieczy i substancji stałych topiących się (np. benzyna, farby)",
+      "c": "Gazów (np. metan, propan-butan)",
+      "d": "Metali lekkich (np. magnez, sód)"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "question": "Jaką nazwę nosi element armatury wodnej służący do łączenia dwóch odcinków węży tłocznych o różnych średnicach (np. W-75 z W-52)?",
+    "options": {
+      "a": "Rozdzielacz",
+      "b": "Zbieracz",
+      "c": "Przełącznik",
+      "d": "Smok ssawny"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "question": "Jaki jest prawidłowy stosunek uciśnięć klatki piersiowej do oddechów ratowniczych podczas resuscytacji krążeniowo-oddechowej (RKO) u osoby dorosłej?",
+    "options": {
+      "a": "15 uciśnięć na 2 oddechy",
+      "b": "30 uciśnięć na 2 oddechy",
+      "c": "30 uciśnięć na 5 oddechów",
+      "d": "15 uciśnięć na 1 oddech"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "question": "Która komenda w musztrze strażackiej jest komendą wykonawczą, po której następuje natychmiastowy ruch?",
+    "options": {
+      "a": "Baczność",
+      "b": "W szeregu",
+      "c": "Na prawo",
+      "d": "W lewo"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "question": "Czego pod żadnym pozorem NIE wolno używać do gaszenia płonącego oleju na patelni?",
+    "options": {
+      "a": "Koca gaśniczego",
+      "b": "Pokrywki od garnka",
+      "c": "Wody",
+      "d": "Gaśnicy przeznaczonej do pożarów grupy F"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "question": "Ile wynosi minimalny wiek kandydata wstępującego do Młodzieżowej Drużyny Pożarniczej (MDP) zgodnie ze wzorcowym statutem OSP?",
+    "options": {
+      "a": "8 lat",
+      "b": "10 lat",
+      "c": "12 lat",
+      "d": "16 lat"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "question": "Jak nazywa się bezbarwny, bezwonny i silnie trujący gaz powstający przy niepełnym spalaniu (np. w niesprawnych piecykach gazowych), potocznie zwany 'cichym zabójcą'?",
+    "options": {
+      "a": "Dwutlenek węgla (CO2)",
+      "b": "Tlenek węgla / czad (CO)",
+      "c": "Metan (CH4)",
+      "d": "Amoniak (NH3)"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "question": "Co oznacza skrót KSRG w polskim systemie ratowniczym?",
+    "options": {
+      "a": "Krajowy System Ratowniczo-Gaśniczy",
+      "b": "Komenda Stołeczna Ratownictwa Górskiego",
+      "c": "Krajowa Służba Ratownictwa Granicznego",
+      "d": "Komisja Spraw Ratownictwa i Gaszenia"
+    },
+    "correct_answer": "a"
+  }
+]
