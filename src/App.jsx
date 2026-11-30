@@ -7,17 +7,24 @@ function App() {
     const [wybranaOdpowiedz, setWybranaOdpowiedz] = useState('')
     const aktualnePytanie = pytania[indeks]
     const [poprawne, setPoprawne] = useState(0)
-
+    const [niepoprawne, setNiepoprawne] = useState(0)
+    const [czySprawdzono, setCzySprawdzono] = useState(0)
 
     const nastepnePytanie = () => {
-        if(wybranaOdpowiedz === aktualnePytanie.correct_answer){
-            setPoprawne(poprawne + 1)
-        }
-
         if(indeks < pytania.length - 1) {
             setIndeks(indeks + 1)
+            setWybranaOdpowiedz('')
+            setCzySprawdzono(false)
         }
-        console.log(poprawne)
+    }
+
+    const sprawdzOdpowiedz = () => {
+        if(wybranaOdpowiedz === aktualnePytanie.correct_answer){
+            setPoprawne(poprawne + 1)
+        }else{
+            setNiepoprawne(niepoprawne + 1)
+        }
+        setCzySprawdzono(true)
     }
   return (
     <>
@@ -38,7 +45,8 @@ function App() {
                   </label>
               ))}
           </div>
-          <button onClick={nastepnePytanie} disabled={indeks===pytania.length - 1}>Przejdz do kolejnego pytania</button>
+          <button onClick={nastepnePytanie} disabled={!czySprawdzono}>Przejdz do kolejnego pytania</button> <button onClick={sprawdzOdpowiedz} disabled={!wybranaOdpowiedz || czySprawdzono}>Sprawdz odpowiedz</button>
+          <br/>Poprawne: {poprawne} Niepoprawne: {niepoprawne}
       </div>
     </>
   )
