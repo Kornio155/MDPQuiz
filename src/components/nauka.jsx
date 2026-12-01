@@ -1,7 +1,8 @@
-import GuzikiPytan from "./guzikiPytan.jsx";
+import GuzikiNauka from "./guzikiNauka.jsx";
+import {useState} from "react";
 
 function Nauka({
-    indeks, liczbaPytan,
+    liczbaPytan,
     aktualnePytanie,
     kolor,
     wybranaOdpowiedz,
@@ -9,9 +10,24 @@ function Nauka({
     poprawne,
     niepoprawne,
     sprawdzOdpowiedz,
-    nastepnePytanie,
+    setCzySprawdzono,
+    setKolor,
+    pytania,
+    setIndeks,
+    indeks,
     czySprawdzono
                       }){
+
+
+    const nastepnePytanie = () => {
+        if(indeks < pytania.length - 1) {
+            setIndeks(indeks + 1)
+            setWybranaOdpowiedz('')
+            setCzySprawdzono(false)
+            setKolor({})
+        }
+    }
+
 
     return (
         <div>
@@ -36,7 +52,7 @@ function Nauka({
             <br/>
             <div id="poprawne">Poprawne: {poprawne}</div>
             <div id="niePoprawne">Niepoprawne: {niepoprawne}</div>
-            <GuzikiPytan indeks={indeks} liczbaPytan={liczbaPytan} wybranaOdpowiedz={wybranaOdpowiedz} sprawdzOdpowiedz={sprawdzOdpowiedz} nastepnePytanie={nastepnePytanie} czySprawdzono={czySprawdzono} />
+            <GuzikiNauka indeks={indeks} liczbaPytan={liczbaPytan} wybranaOdpowiedz={wybranaOdpowiedz} sprawdzOdpowiedz={sprawdzOdpowiedz} nastepnePytanie={nastepnePytanie} czySprawdzono={czySprawdzono} />
         </div>
     );
 }

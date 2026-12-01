@@ -1,12 +1,28 @@
 import { useState } from "react";
+import GuzikiEgzamin from "./guzikiEgzamin.jsx";
+import Podsumowanie from "./podsumowanie.jsx";
 
 function Egzamin({ pytania, wylosowanePytania}) {
 
 
     const [indeks, setIndeks] = useState(0);
     const [wybranaOdpowiedz, setWybranaOdpowiedz] = useState("");
+    const [czyZakonczono, setCzyZakonczono] = useState(false);
 
     const aktualnePytanie = wylosowanePytania[indeks];
+
+    const nastepnePytanie = () => {
+        if (indeks < wylosowanePytania.length - 1) {
+            setIndeks((i) => i + 1);
+            setWybranaOdpowiedz("");
+        } else {
+            setCzyZakonczono(true);
+        }
+    };
+
+    if (czyZakonczono) {
+        return <Podsumowanie/>
+    }
 
     return (
         <div>
@@ -31,6 +47,7 @@ function Egzamin({ pytania, wylosowanePytania}) {
                     </label>
                 ))}
             </div>
+            <GuzikiEgzamin nastepnePytanie={nastepnePytanie} wybranaOdpowiedz={wybranaOdpowiedz} liczbaPytan={pytania.length} indeks={indeks} wylosowanePytania={wylosowanePytania} />
         </div>
     );
 }

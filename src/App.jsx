@@ -4,7 +4,6 @@ import {useState} from "react";
 import Nauka from "./components/nauka.jsx";
 import ZmianaTrybu from "./components/zmianaTrybu.jsx";
 import Egzamin from "./components/egzamin.jsx";
-import GuzikiPytan from "./components/guzikiPytan.jsx";
 
 
 function App() {
@@ -13,8 +12,8 @@ function App() {
     const aktualnePytanie = pytania[indeks]
     const [poprawne, setPoprawne] = useState(0)
     const [niepoprawne, setNiepoprawne] = useState(0)
-    const [czySprawdzono, setCzySprawdzono] = useState(0)
-    const [kolor, setKolor] = useState('black')
+    const [czySprawdzono, setCzySprawdzono] = useState(false)
+    const [kolor, setKolor] = useState({})
     const [blednaOdpowiedz, setBlednaOdpowiedz] = useState([])
     const [tryb, setTryb] = useState('nauka')
 
@@ -24,15 +23,7 @@ function App() {
             .slice(0, 3);
     });
 
-    const nastepnePytanie = () => {
-        if(indeks < pytania.length - 1) {
-            setIndeks(indeks + 1)
 
-            setWybranaOdpowiedz('')
-            setCzySprawdzono(false)
-            setKolor('black')
-        }
-    }
 
     const sprawdzOdpowiedz = () => {
         if(wybranaOdpowiedz === aktualnePytanie.correct_answer){
@@ -59,18 +50,22 @@ function App() {
   return (
     <>
         {tryb === "nauka" ?
-            <Nauka indeks={indeks} liczbaPytan={pytania.length}
-                                   aktualnePytanie={aktualnePytanie}
-                                   kolor={kolor}
-                                   wybranaOdpowiedz={wybranaOdpowiedz}
-                                   setWybranaOdpowiedz={setWybranaOdpowiedz}
-                                   sprawdzOdpowiedz={sprawdzOdpowiedz}
-                                   czySprawdzono={czySprawdzono}
-                                   nastepnePytanie={nastepnePytanie}
-                                   poprawne={poprawne}
-                                   niepoprawne={niepoprawne}
+            <Nauka liczbaPytan={pytania.length}
+                   aktualnePytanie={aktualnePytanie}
+                   kolor={kolor}
+                   wybranaOdpowiedz={wybranaOdpowiedz}
+                   setWybranaOdpowiedz={setWybranaOdpowiedz}
+                   sprawdzOdpowiedz={sprawdzOdpowiedz}
+                   poprawne={poprawne}
+                   niepoprawne={niepoprawne}
+                   setCzySprawdzono={setCzySprawdzono}
+                   setKolor={setKolor}
+                   pytania={pytania}
+                   setIndeks={setIndeks}
+                   indeks={indeks}
+                   czySprawdzono={czySprawdzono}
         /> :
-            <Egzamin pytania={pytania} wylosowanePytania={wylosowanePytania}/>}
+            <Egzamin pytania={pytania} wylosowanePytania={wylosowanePytania} />}
         <ZmianaTrybu setTryb={setTryb} tryb={tryb} />
     </>
   )

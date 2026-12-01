@@ -1,4 +1,4 @@
-function GuzikiPytan({
+function GuzikiNauka({
     indeks,
     sprawdzOdpowiedz,
     czySprawdzono,
@@ -18,4 +18,4 @@ function GuzikiPytan({
         </div>
     )
 }
-export default GuzikiPytan
+export default GuzikiNauka
