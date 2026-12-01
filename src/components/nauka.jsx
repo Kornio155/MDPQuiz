@@ -1,3 +1,4 @@
+
 export function Nauka({
     indeks, liczbaPytan,
     aktualnePytanie,
@@ -9,8 +10,9 @@ export function Nauka({
     nastepnePytanie,
     poprawne,
     niepoprawne,
-    tekstGuzika
+    // tekstGuzika
                       }){
+
     return (
         <div>
             <p className="paragraf">Pytanie {indeks + 1} z {liczbaPytan}</p>
@@ -34,7 +36,7 @@ export function Nauka({
                 Sprawdz odpowiedz
             </button>
             <button id="nastepnyGuzik" onClick={nastepnePytanie} disabled={!czySprawdzono}>
-                {tekstGuzika}
+                {indeks === 9 ?  "Zakończ test" : "Kolejne pytanie"}
             </button>
             <br/>
             <div id="poprawne">Poprawne: {poprawne}</div>

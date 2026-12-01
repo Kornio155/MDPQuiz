@@ -13,7 +13,7 @@ function App() {
     const [czySprawdzono, setCzySprawdzono] = useState(0)
     const [kolor, setKolor] = useState('black')
     const [blednaOdpowiedz, setBlednaOdpowiedz] = useState([])
-    const [tekstGuzika, setTekstGuzika] = useState('Przejdź do kolejnego pytania')
+
 
     /*let nauka = [
         {indeks},
@@ -30,13 +30,10 @@ function App() {
     const nastepnePytanie = () => {
         if(indeks < pytania.length - 1) {
             setIndeks(indeks + 1)
+
             setWybranaOdpowiedz('')
             setCzySprawdzono(false)
             setKolor('black')
-        }else if(indeks === pytania.length - 1) {
-            setTekstGuzika("Zakończ test")
-        }else{
-            //tu bedzie wywolanie komponentu podsumowanie gdzie bedzie lista pytan ze zlymi odpowiedziami, glownie potrzebne do czesci egzamin
         }
     }
 
@@ -61,6 +58,7 @@ function App() {
         })
         setKolor(noweKolory)
     }
+
   return (
     <>
         <Nauka indeks={indeks} liczbaPytan={pytania.length}
@@ -73,7 +71,7 @@ function App() {
                nastepnePytanie={nastepnePytanie}
                poprawne={poprawne}
                niepoprawne={niepoprawne}
-               tekstGuzika={tekstGuzika}
+               //tekstGuzika={tekstGuzika}
         />
     </>
   )
