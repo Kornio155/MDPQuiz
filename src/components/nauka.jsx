@@ -1,16 +1,16 @@
+import GuzikiPytan from "./guzikiPytan.jsx";
 
-export function Nauka({
+function Nauka({
     indeks, liczbaPytan,
     aktualnePytanie,
     kolor,
     wybranaOdpowiedz,
     setWybranaOdpowiedz,
-    sprawdzOdpowiedz,
-    czySprawdzono,
-    nastepnePytanie,
     poprawne,
     niepoprawne,
-    // tekstGuzika
+    sprawdzOdpowiedz,
+    nastepnePytanie,
+    czySprawdzono
                       }){
 
     return (
@@ -32,15 +32,13 @@ export function Nauka({
                     </label>
                 ))}
             </div>
-            <button id="sprawdzGuzik" onClick={sprawdzOdpowiedz} disabled={!wybranaOdpowiedz || czySprawdzono}>
-                Sprawdz odpowiedz
-            </button>
-            <button id="nastepnyGuzik" onClick={nastepnePytanie} disabled={!czySprawdzono}>
-                {indeks === 9 ?  "Zakończ test" : "Kolejne pytanie"}
-            </button>
+
             <br/>
             <div id="poprawne">Poprawne: {poprawne}</div>
             <div id="niePoprawne">Niepoprawne: {niepoprawne}</div>
+            <GuzikiPytan indeks={indeks} liczbaPytan={liczbaPytan} wybranaOdpowiedz={wybranaOdpowiedz} sprawdzOdpowiedz={sprawdzOdpowiedz} nastepnePytanie={nastepnePytanie} czySprawdzono={czySprawdzono} />
         </div>
     );
 }
+
+export default Nauka
