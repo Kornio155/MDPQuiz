@@ -1,5 +1,6 @@
 import GuzikiNauka from "./guzikiNauka.jsx";
 import {useState} from "react";
+import ZmianaTrybu from "./zmianaTrybu.jsx";
 
 function Nauka({
     liczbaPytan,
@@ -15,7 +16,9 @@ function Nauka({
     pytania,
     setIndeks,
     indeks,
-    czySprawdzono
+    czySprawdzono,
+    setTryb,
+    tryb
                       }){
 
 
@@ -30,7 +33,7 @@ function Nauka({
 
 
     return (
-        <div>
+        <div id="naukaDiv">
             <p className="paragraf">Pytanie {indeks + 1} z {liczbaPytan}</p>
             <h2 id={"tresc"}>{aktualnePytanie.question}</h2>
             <div>
@@ -53,7 +56,8 @@ function Nauka({
             <div id="poprawne">Poprawne: {poprawne}</div>
             <div id="niePoprawne">Niepoprawne: {niepoprawne}</div>
             <GuzikiNauka indeks={indeks} liczbaPytan={liczbaPytan} wybranaOdpowiedz={wybranaOdpowiedz} sprawdzOdpowiedz={sprawdzOdpowiedz} nastepnePytanie={nastepnePytanie} czySprawdzono={czySprawdzono} />
-        </div>
+            <ZmianaTrybu setTryb={setTryb} tryb={tryb} />
+            </div>
     );
 }
 

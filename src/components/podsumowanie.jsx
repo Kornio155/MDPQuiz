@@ -15,7 +15,7 @@ function Podsumowanie({ wylosowanePytania = [], odpowiedziUzytkownika = [] }) {
                 const poprawna = pytanie.correct_answer;
 
                 return (
-                    <div key={pytanie.id ?? i} style={{ marginBottom: "24px" }}>
+                    <div key={pytanie.id ?? i} style={{ marginBottom: "24px" }} id="pytanieDiv">
                         <p className="paragraf">
                             Pytanie {i + 1} z {wylosowanePytania.length}
                         </p>

@@ -1,8 +1,9 @@
 import { useState } from "react";
 import GuzikiEgzamin from "./guzikiEgzamin.jsx";
 import Podsumowanie from "./podsumowanie.jsx";
+import ZmianaTrybu from "./zmianaTrybu.jsx";
 
-function Egzamin({ wylosowanePytania = [] }) {
+function Egzamin({ wylosowanePytania = [], setTryb, tryb}) {
     const [indeks, setIndeks] = useState(0);
     const [wybranaOdpowiedz, setWybranaOdpowiedz] = useState("");
     const [odpowiedziUzytkownika, setOdpowiedziUzytkownika] = useState([]);
@@ -31,7 +32,7 @@ function Egzamin({ wylosowanePytania = [] }) {
     }
 
     return (
-        <div>
+        <div id="egzaminDiv">
             <p className="paragraf">
                 Pytanie {indeks + 1} z {wylosowanePytania.length}
             </p>
@@ -59,6 +60,7 @@ function Egzamin({ wylosowanePytania = [] }) {
                 liczbaPytan={wylosowanePytania.length}
                 indeks={indeks}
             />
+            <ZmianaTrybu setTryb={setTryb} tryb={tryb} />
         </div>
     );
 }

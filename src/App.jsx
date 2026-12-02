@@ -64,9 +64,10 @@ function App() {
                    setIndeks={setIndeks}
                    indeks={indeks}
                    czySprawdzono={czySprawdzono}
+                   setTryb={setTryb}
+                   tryb={tryb}
         /> :
-            <Egzamin pytania={pytania} wylosowanePytania={wylosowanePytania} />}
-        <ZmianaTrybu setTryb={setTryb} tryb={tryb} />
+            <Egzamin pytania={pytania} wylosowanePytania={wylosowanePytania} setTryb={setTryb} tryb={tryb} />}
     </>
   )
 }

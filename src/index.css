@@ -1,6 +1,7 @@
-*{
+body{
   text-align: center;
   overflow-x: hidden;
+  background-color: bisque;
 }
 
 #tresc{
@@ -26,4 +27,16 @@
   border: 1px solid black;
   cursor: pointer;
   margin: 5px;
+}
+
+#naukaDiv, #egzaminDiv, #pytanieDiv{
+  border: 1px solid black;
+  border-radius: 50px;
+  width: 50%;
+  text-align: center;
+  margin: 0 auto;
+  box-shadow: 2px 4px 6px rgba(0,0,0,0.5);
+  background-color: #a0c2ff;
+  overflow: hidden;
+  padding: 10px;
 }
