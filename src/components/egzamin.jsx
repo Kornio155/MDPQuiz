@@ -2,16 +2,17 @@ import { useState } from "react";
 import GuzikiEgzamin from "./guzikiEgzamin.jsx";
 import Podsumowanie from "./podsumowanie.jsx";
 
-function Egzamin({ pytania, wylosowanePytania}) {
-
-
+function Egzamin({ wylosowanePytania = [] }) {
     const [indeks, setIndeks] = useState(0);
     const [wybranaOdpowiedz, setWybranaOdpowiedz] = useState("");
+    const [odpowiedziUzytkownika, setOdpowiedziUzytkownika] = useState([]);
     const [czyZakonczono, setCzyZakonczono] = useState(false);
 
     const aktualnePytanie = wylosowanePytania[indeks];
 
     const nastepnePytanie = () => {
+        setOdpowiedziUzytkownika((poprzednie) => [...poprzednie, wybranaOdpowiedz]);
+
         if (indeks < wylosowanePytania.length - 1) {
             setIndeks((i) => i + 1);
             setWybranaOdpowiedz("");
@@ -21,7 +22,12 @@ function Egzamin({ pytania, wylosowanePytania}) {
     };
 
     if (czyZakonczono) {
-        return <Podsumowanie/>
+        return (
+            <Podsumowanie
+                wylosowanePytania={wylosowanePytania}
+                odpowiedziUzytkownika={odpowiedziUzytkownika}
+            />
+        );
     }
 
     return (
@@ -47,7 +53,12 @@ function Egzamin({ pytania, wylosowanePytania}) {
                     </label>
                 ))}
             </div>
-            <GuzikiEgzamin nastepnePytanie={nastepnePytanie} wybranaOdpowiedz={wybranaOdpowiedz} liczbaPytan={pytania.length} indeks={indeks} wylosowanePytania={wylosowanePytania} />
+            <GuzikiEgzamin
+                nastepnePytanie={nastepnePytanie}
+                wybranaOdpowiedz={wybranaOdpowiedz}
+                liczbaPytan={wylosowanePytania.length}
+                indeks={indeks}
+            />
         </div>
     );
 }

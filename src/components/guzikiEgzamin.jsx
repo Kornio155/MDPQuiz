@@ -1,16 +1,20 @@
 function GuzikiEgzamin({
-    wybranaOdpowiedz,
-    indeks,
-    nastepnePytanie,
-    wylosowanePytania
-
-                     }){
+                           wybranaOdpowiedz,
+                           liczbaPytan = 0,
+                           indeks,
+                           nastepnePytanie
+                       }) {
     return (
         <div>
-            <button id="nastepnyGuzik" onClick={nastepnePytanie} disabled={!wybranaOdpowiedz}>
-                {indeks === (wylosowanePytania.length - 1) ?  "Zakończ test" : "Kolejne pytanie"}
+            <button
+                id="nastepnyGuzik"
+                onClick={nastepnePytanie}
+                disabled={!wybranaOdpowiedz}
+            >
+                {indeks === liczbaPytan - 1 ? "Zakończ test" : "Kolejne pytanie"}
             </button>
         </div>
-    )
+    );
 }
-export default GuzikiEgzamin
+
+export default GuzikiEgzamin;
