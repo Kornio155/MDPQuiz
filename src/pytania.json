@@ -1,102 +1,2422 @@
 [
   {
-    "question": "Jaki jest ogólnopolski numer alarmowy obowiązujący na terenie całej Unii Europejskiej?",
+    "id": 1,
+    "question": "W którym roku nastąpiło utworzenie Związku Ochotniczych Straży Pożarnych?",
     "options": {
-      "a": "998",
-      "b": "999",
-      "c": "112",
-      "d": "997"
-    },
-    "correct_answer": "c"
-  },
-  {
-    "question": "Kto jest patronem strażaków, którego święto obchodzimy 4 maja?",
-    "options": {
-      "a": "Św. Krzysztof",
-      "b": "Św. Florian",
-      "c": "Św. Jerzy",
-      "d": "Św. Jan Nepomucen"
-    },
-    "correct_answer": "b"
-  },
-  {
-    "question": "Do gaszenia jakiej grupy pożarów przeznaczona jest gaśnica oznaczona literą B?",
-    "options": {
-      "a": "Ciał stałych (np. drewno, papier)",
-      "b": "Cieczy i substancji stałych topiących się (np. benzyna, farby)",
-      "c": "Gazów (np. metan, propan-butan)",
-      "d": "Metali lekkich (np. magnez, sód)"
-    },
-    "correct_answer": "b"
-  },
-  {
-    "question": "Jaką nazwę nosi element armatury wodnej służący do łączenia dwóch odcinków węży tłocznych o różnych średnicach (np. W-75 z W-52)?",
-    "options": {
-      "a": "Rozdzielacz",
-      "b": "Zbieracz",
-      "c": "Przełącznik",
-      "d": "Smok ssawny"
-    },
-    "correct_answer": "c"
-  },
-  {
-    "question": "Jaki jest prawidłowy stosunek uciśnięć klatki piersiowej do oddechów ratowniczych podczas resuscytacji krążeniowo-oddechowej (RKO) u osoby dorosłej?",
-    "options": {
-      "a": "15 uciśnięć na 2 oddechy",
-      "b": "30 uciśnięć na 2 oddechy",
-      "c": "30 uciśnięć na 5 oddechów",
-      "d": "15 uciśnięć na 1 oddech"
-    },
-    "correct_answer": "b"
-  },
-  {
-    "question": "Która komenda w musztrze strażackiej jest komendą wykonawczą, po której następuje natychmiastowy ruch?",
-    "options": {
-      "a": "Baczność",
-      "b": "W szeregu",
-      "c": "Na prawo",
-      "d": "W lewo"
+      "a": "1956",
+      "b": "1935",
+      "c": "1918",
+      "d": "1921"
     },
     "correct_answer": "a"
   },
   {
-    "question": "Czego pod żadnym pozorem NIE wolno używać do gaszenia płonącego oleju na patelni?",
+    "id": 2,
+    "question": "Jak nazywa się czasopismo strażaków ochotników?",
     "options": {
-      "a": "Koca gaśniczego",
-      "b": "Pokrywki od garnka",
-      "c": "Wody",
-      "d": "Gaśnicy przeznaczonej do pożarów grupy F"
+      "a": "W Akcji",
+      "b": "Strażak",
+      "c": "Przegląd Pożarniczy",
+      "d": "Ognistrz"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 3,
+    "question": "Jak nazywał się twórca zorganizowanego ruchu strażackiego w Polsce?",
+    "options": {
+      "a": "Józef Piłsudski",
+      "b": "Józef Tuliszkowski",
+      "c": "gen. Władysław Sikorski",
+      "d": "Bolesław Chomicz"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 4,
+    "question": "Kto kieruje Ochotniczą Strażą Pożarną?",
+    "options": {
+      "a": "Naczelnik",
+      "b": "Przewodniczący Komisji Rewizyjnej",
+      "c": "Prezes",
+      "d": "Komendant Gminny"
     },
     "correct_answer": "c"
   },
   {
-    "question": "Ile wynosi minimalny wiek kandydata wstępującego do Młodzieżowej Drużyny Pożarniczej (MDP) zgodnie ze wzorcowym statutem OSP?",
+    "id": 5,
+    "question": "Co ile lat odbywają się zebrania sprawozdawcze w OSP?",
     "options": {
-      "a": "8 lat",
-      "b": "10 lat",
-      "c": "12 lat",
-      "d": "16 lat"
+      "a": "co dwa",
+      "b": "co pięć",
+      "c": "co trzy",
+      "d": "co rok"
     },
-    "correct_answer": "b"
+    "correct_answer": "d"
   },
   {
-    "question": "Jak nazywa się bezbarwny, bezwonny i silnie trujący gaz powstający przy niepełnym spalaniu (np. w niesprawnych piecykach gazowych), potocznie zwany 'cichym zabójcą'?",
+    "id": 6,
+    "question": "Czy kierujący działaniami ratowniczymi może wstrzymać ruch drogowy?",
     "options": {
-      "a": "Dwutlenek węgla (CO2)",
-      "b": "Tlenek węgla / czad (CO)",
-      "c": "Metan (CH4)",
-      "d": "Amoniak (NH3)"
-    },
-    "correct_answer": "b"
-  },
-  {
-    "question": "Co oznacza skrót KSRG w polskim systemie ratowniczym?",
-    "options": {
-      "a": "Krajowy System Ratowniczo-Gaśniczy",
-      "b": "Komenda Stołeczna Ratownictwa Górskiego",
-      "c": "Krajowa Służba Ratownictwa Granicznego",
-      "d": "Komisja Spraw Ratownictwa i Gaszenia"
+      "a": "może",
+      "b": "może tylko na drogach gminnych",
+      "c": "może, tylko wtedy gdy współdziała z Policją",
+      "d": "nie może"
     },
     "correct_answer": "a"
+  },
+  {
+    "id": 7,
+    "question": "Jaki jest najwyższy organ władzy OSP?",
+    "options": {
+      "a": "Zarząd",
+      "b": "Komisja Rewizyjna",
+      "c": "Walne Zebranie",
+      "d": "Sąd Honorowy"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 8,
+    "question": "Kto jest patronem strażaków?",
+    "options": {
+      "a": "św. Stanisław",
+      "b": "św. Krzysztof",
+      "c": "św. Florian",
+      "d": "św. Wojciech"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 9,
+    "question": "Minimum ile osób potrzeba do utworzenia OSP?",
+    "options": {
+      "a": "15",
+      "b": "7",
+      "c": "10",
+      "d": "20"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 10,
+    "question": "Numer telefonu 998 jest numerem alarmowym do?",
+    "options": {
+      "a": "straży pożarnej",
+      "b": "straży miejskiej",
+      "c": "policji",
+      "d": "pogotowia ratunkowego"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 11,
+    "question": "Hymn związku OSP RP nosi tytuł:",
+    "options": {
+      "a": "Hej strażacy wszyscy razem",
+      "b": "Rycerze Floriana",
+      "c": "Marsz Strażacki",
+      "d": "Rota"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 12,
+    "question": "Aby uczestniczyć w akcjach ratowniczo-gaśniczych należy:",
+    "options": {
+      "a": "mieć ukończone 21 lat i kurs kwalifikowanej pierwszej pomocy",
+      "b": "mieć ukończone 18 lat, szkolenie podstawowe i aktualne badania lekarskie",
+      "c": "mieć ukończone 16 lat, aktualne badania lekarskie, szkolenie podstawowe",
+      "d": "mieć ukończone 18 lat, posiadać aktualne badania lekarskie"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 13,
+    "question": "Co oznacza skrót PSP?",
+    "options": {
+      "a": "Polska Straż Pożarna",
+      "b": "Powiatowa Straż Pożarna",
+      "c": "Państwowa Straż Pożarna",
+      "d": "Państwowa Straż Przeciwpożarowa"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 14,
+    "question": "Skrót SITP oznacza:",
+    "options": {
+      "a": "Stowarzyszenie Inżynierów Techniki Przeciwpożarowej",
+      "b": "Społeczny Instytut Techniki Pożarniczej",
+      "c": "Stowarzyszenie Instalatorów Techniki Przeciwpożarowej",
+      "d": "Stowarzyszenie Inżynierów i Techników Pożarnictwa"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 15,
+    "question": "Co oznacza skrót KSRG?:",
+    "options": {
+      "a": "Krajowy System Ratowniczo Gaśniczy",
+      "b": "Krajowa Służba Ratowniczo Gaśnicza",
+      "c": "Komenda Systemu Ratowniczo-Gaśniczego",
+      "d": "Krajowy System Ratownictwa Gaśniczego"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 16,
+    "question": "Państwowa Straż Pożarna została utworzona:",
+    "options": {
+      "a": "w 1989 roku",
+      "b": "w 1921 roku",
+      "c": "w 1992 roku",
+      "d": "w 1975 roku"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 17,
+    "question": "Kiedy obchodzone są Dni Ochrony Przeciwpożarowej?",
+    "options": {
+      "a": "w lipcu",
+      "b": "we wrześniu",
+      "c": "w maju",
+      "d": "w kwietniu"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 18,
+    "question": "Kto jest obecnie Komendantem Głównym PSP?",
+    "options": {
+      "a": "Andrzej Bartkowiak",
+      "b": "Wojciech Kruczek",
+      "c": "Piotr Filipek",
+      "d": "Mariusz Feltynowski"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 19,
+    "question": "Jaką funkcję sprawuje kierujący władzami związku?",
+    "options": {
+      "a": "Przewodniczącego Związku",
+      "b": "Naczelnika Krajowego",
+      "c": "Prezesa Zarządu Głównego",
+      "d": "Komendanta Głównego"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 20,
+    "question": "Aby podać pianę gaśniczą należy:",
+    "options": {
+      "a": "wytworzyć mieszaninę wody ze środkiem pianotwórczym i zakończyć linię gaśniczą prądownicą pianową",
+      "b": "podać wodę do węży i zakończyć linię gaśniczą prądownicą pianową",
+      "c": "podać wodę do węży i zakończyć linię gaśniczą wytwornicą piany",
+      "d": "połączyć zasysacz liniowy z wężem ssawnym bez środka pianotwórczego"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 21,
+    "question": "Niezbędnym czynnikiem palenia się jest obecność:",
+    "options": {
+      "a": "tlenku węgla, drewna, zapałki",
+      "b": "dwutlenku węgla, papieru, źródła ciepła",
+      "c": "azotu, iskry elektrycznej, paliwa",
+      "d": "tlenu, źródła ciepła, materiału palnego"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 22,
+    "question": "Jaką grupę pożarów określa symbol B umieszczony na gaśnicy?",
+    "options": {
+      "a": "pożar gazów",
+      "b": "pożar metali lekkich",
+      "c": "pożary ciał stałych głównie pochodzenia organicznego, przy spalaniu których obok innych zjawisk występuje zjawisko żarzenia",
+      "d": "pożar cieczy palnych lub materiałów topiących się"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 23,
+    "question": "Co to jest geofon?",
+    "options": {
+      "a": "urządzenie do wykrywania zasypanych osób",
+      "b": "przyrząd do pomiaru ciśnienia w hydrancie",
+      "c": "urządzenie do neutralizacji plam oleju",
+      "d": "środek gaśniczy"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 24,
+    "question": "Do czego służy tłumica?",
+    "options": {
+      "a": "tłumienia spalin",
+      "b": "odcinania dopływu gazu w rurociągach",
+      "c": "do gaszenia pożarów traw",
+      "d": "tłumienia drgań"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 25,
+    "question": "Kto głównie ponosi koszty utrzymania i wyposażenia OSP?",
+    "options": {
+      "a": "Sołtys danej miejscowości",
+      "b": "Komenda Straży Pożarnej",
+      "c": "Gmina",
+      "d": "Starostwo Powiatowe"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 26,
+    "question": "Akademia Pożarnicza ma siedzibę w:",
+    "options": {
+      "a": "Częstochowie",
+      "b": "Poznaniu",
+      "c": "Krakowie",
+      "d": "Warszawie"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 27,
+    "question": "Co oznacza skrót KCKRiOL?",
+    "options": {
+      "a": "Krajowy Komitet Crisisowy Ratownictwa i Ochrony Ludności",
+      "b": "Krajowe Centrum Komend Ratowniczych i Ochronnych Ludności",
+      "c": "Krajowe Centrum Koordynacji Ratownictwa i Ochrony Ludności",
+      "d": "Komisja Centralna Koordynacji Ratownictwa i Ochrony Ludności"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 28,
+    "question": "Co oznacza skrót CTIF?",
+    "options": {
+      "a": "Międzynarodowa Organizacja ds. Zwalczania Pożarów",
+      "b": "Centralne Towarzystwo Inżynierów Pożarnictwa",
+      "c": "Międzynarodowy Komitet Techniczny do spraw Zapobiegania i Zwalczania Pożarów",
+      "d": "Certyfikat Specjalistycznego Sprzętu Pożarniczego"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 29,
+    "question": "Symbol W-75 oznacza:",
+    "options": {
+      "a": "wąż pożareniczy ssawny o ciśnieniu roboczym 75 bar",
+      "b": "wąż pożarniczy tłoczny o średnicy 75 mm",
+      "c": "wąż pożarniczy tłoczny grubości 75 cm",
+      "d": "wąż pożarnicz tłoczny o długości 75 m"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 30,
+    "question": "Zaczadzenie następuje na wskutek wdychania?",
+    "options": {
+      "a": "dwutlenku węgla",
+      "b": "tlenku węgla",
+      "c": "oparów alkoholu",
+      "d": "tlenku azotu"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 31,
+    "question": "Ubranie żaroodporne służy do?",
+    "options": {
+      "a": "ochrony ratownika w czasie działań ratowniczych",
+      "b": "ochrony przed promieniami słonecznymi",
+      "c": "pracy wyłącznie w niskich temperaturach",
+      "d": "ochrony przed szerszeniami"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 32,
+    "question": "Ile jest kategorii zagrożenia ludzi?",
+    "options": {
+      "a": "dwie",
+      "b": "trzy",
+      "c": "osiem",
+      "d": "pięć"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 33,
+    "question": "Odległość dojścia do sprzętu przeciwpożarowego nie powinna przekraczać?",
+    "options": {
+      "a": "20 m",
+      "b": "30 m",
+      "c": "50 m",
+      "d": "15 m"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 34,
+    "question": "Samochód pożarniczy ze zbiornikiem na wodę o pojemności 2,5 tys. litrów i autopompą o wydajności 1 600 l/min oznaczamy ?",
+    "options": {
+      "a": "GBA 2500/16",
+      "b": "GLBA 2,5/16",
+      "c": "GCBA 25/16",
+      "d": "GBA 2,5/16"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 35,
+    "question": "Gaśnice powinny być kontrolowane?",
+    "options": {
+      "a": "nie rzadziej niż raz w roku",
+      "b": "co pięć lat",
+      "c": "nie rzadziej niż co dwa lata",
+      "d": "co sześć miesięcy"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 36,
+    "question": "CNBOP jest to:",
+    "options": {
+      "a": "Centralne Naukowe Biuro Ochrony Przeciwpożarowej",
+      "b": "Centrum Naukowo Badawcze Ochrony Przeciwpożarowej",
+      "c": "Centralny Nadzór Bezpieczeństwa i Ochrony Przeciwpożarowej",
+      "d": "Centrum Naukowych Badań dla Ochrony Przeciwpożarowej"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 37,
+    "question": "Wstrząs to?",
+    "options": {
+      "a": "uraz mózgu",
+      "b": "wynik uderzenia",
+      "c": "stan zagrożenia życia",
+      "d": "krótkotrwały skurcz mięśni"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 38,
+    "question": "Podczas oparzenia należy miejsce oparzenia:",
+    "options": {
+      "a": "posmarować maścią lub kremem",
+      "b": "zdezynfekować spirytusem",
+      "c": "schłodzić wodą i założyć jałowy opatrunek",
+      "d": "przekłuć powstałe pęcherze"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 39,
+    "question": "Na jakim tle umieszcza się znaki ewakuacyjne?",
+    "options": {
+      "a": "czerwonym",
+      "b": "żółtym",
+      "c": "niebieskim",
+      "d": "zielonym"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 40,
+    "question": "Długość węża tłocznego znajdującego się na wyposażeniu straży pożarnej wynosi ?",
+    "options": {
+      "a": "30 m",
+      "b": "20 m",
+      "c": "25 m",
+      "d": "15 m"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 41,
+    "question": "Co jest środkiem gaśniczym w gaśnicy śniegowej?",
+    "options": {
+      "a": "proszek węglanowy",
+      "b": "tlenek węgla",
+      "c": "śnieg",
+      "d": "dwutlenek węgla"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 42,
+    "question": "Litera C w symbolu samochodu gaśniczego GCBA oznacza, że:",
+    "options": {
+      "a": "jest to samochód zapewniający komfort jazdy",
+      "b": "jest to samochód do gaszenia pożarów grupy C",
+      "c": "jest to samochód gaśniczy ciężki",
+      "d": "jest to samochód z cysterną"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 43,
+    "question": "Jakich urządzeń strażacy używają do uwalniania osób zakleszczonych w wypadkach drogowych?",
+    "options": {
+      "a": "tłumic i bosaków",
+      "b": "toporków strażackich",
+      "c": "pił do ciecia drewna",
+      "d": "narzędzi hydraulicznych"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 44,
+    "question": "Kto jest najwyższą władzą w Związku Ochotniczych Straży Pożarnych RP?",
+    "options": {
+      "a": "Zarząd Główny",
+      "b": "Główna Komisja Rewizyjna",
+      "c": "Zjazd Krajowy",
+      "d": "Prezes Zarządu Głównego"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 45,
+    "question": "Wymień znane ci urządzenia wchodzące w skład zestawu hydraulicznego:",
+    "options": {
+      "a": "nożyce, rozpieracz, obcinacz do pedałów",
+      "b": "piła, bosak",
+      "c": "prądownica, rozdzielacz, zasysacz",
+      "d": "poduszka powietrzna wysokociśnieniowa, poduszka powietrzna niskociśnieniowa"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 46,
+    "question": "Jaką grupę pożarów określa symbol A umieszczony na gaśnicy?",
+    "options": {
+      "a": "pożary ciał stałych głównie pochodzenia organicznego, przy spalaniu których obok innych zjawisk występuje zjawisko żarzenia",
+      "b": "pożar gazów",
+      "c": "pożary tłuszczów i olejów kuchennych",
+      "d": "pożar cieczy palnych lub materiałów topiących się"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 47,
+    "question": "Wydobywający się CO2 (dwutlenek węgla) z gaśnicy śniegowej osiąga temperaturę:",
+    "options": {
+      "a": "-35°C",
+      "b": "-79°C",
+      "c": "-10°C",
+      "d": "2°C"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 48,
+    "question": "Kadeci to słuchacze :",
+    "options": {
+      "a": "Szkoły Aspirantów Pożarnictwa",
+      "b": "Akademii Pożarniczej",
+      "c": "Szkoły Podoficerów Pożarnictwa",
+      "d": "Kursu Podstawowego Strażaków Ratowników OSP"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 49,
+    "question": "Ochotnicza Straż Pożarna jest :",
+    "options": {
+      "a": "Spółką prawa handlowego",
+      "b": "Partią",
+      "c": "Jednostką Samorządu Gminnego",
+      "d": "Stowarzyszeniem"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 50,
+    "question": "Czy samochód GBAM posiada motopompę i autopompę?",
+    "options": {
+      "a": "tak",
+      "b": "może posiadać",
+      "c": "posiada tylko motopompę",
+      "d": "nie"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 51,
+    "question": "Do podawania piany średniej używamy :",
+    "options": {
+      "a": "prądownicy wodnej typu Turbo",
+      "b": "wytwornicy pianowej",
+      "c": "generatora piany",
+      "d": "prądownicy pianowej"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 52,
+    "question": "Co oznacza skrót MDP?",
+    "options": {
+      "a": "Młodzieżowa Drużyna Pożarnicza",
+      "b": "Miejska Drużyna Pożarnicza",
+      "c": "Męskie Drużyny Pożarnicze",
+      "d": "Młodzieżowa Drużyna Przeciwpożarowa"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 53,
+    "question": "Co to jest system selektywnego alarmowania:",
+    "options": {
+      "a": "możliwość zdalnego uruchamiania wybranej syreny przez dyżurnego strażaka z PSP",
+      "b": "automatyczne otwieranie bram garażowych w remizie",
+      "c": "możliwość wybrania określonego numeru telefonu przez dyżurnego strażaka PSP celem zaalarmowania OSP",
+      "d": "możliwość zdalnego uruchamiania wybranego samochodu strażackiego"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 54,
+    "question": "Do jakiej grupy zaliczymy pożary materiałów stałych, zwykle pochodzenia organicznego, których normalnie spalanie zachodzi z tworzeniem żarzących się węgli:",
+    "options": {
+      "a": "grupa C",
+      "b": "grupa F",
+      "c": "grupa A",
+      "d": "grupa B"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 55,
+    "question": "Pod jakim hasłem odbywa się Ogólnopolski Turniej Wiedzy Pożarniczej?:",
+    "options": {
+      "a": "Bezpieczna Młodzież w Straży",
+      "b": "Młodzież w Walce z Pożarami",
+      "c": "Młodzież Walczy z Pożarami",
+      "d": "Młodzież Zapobiega Pożarom"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 56,
+    "question": "Linia zasilająca to:",
+    "options": {
+      "a": "linia wężowa od nasady tłocznej pompy pożarniczej ustawionej na stanowisku wodnym do rozdzielcza",
+      "b": "linia wężowa od rozdzielacza do prądownicy",
+      "c": "linia wężowa od punktu czerpania wody do nasady ssawnej pompy pożarniczej",
+      "d": "linia wężowa od nasady hydrantu do nasady ssawnej pompy pożarniczej lub bezpośrednio do zbiornika wodnego samochodu gaśniczego"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 57,
+    "question": "Które z wymienionych substancji można gasić wodą?",
+    "options": {
+      "a": "sód",
+      "b": "magnez",
+      "c": "słoma",
+      "d": "potas"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 58,
+    "question": "Co oznacza symbol GBAM:",
+    "options": {
+      "a": "samochód specjalny gaśniczy z autopompą",
+      "b": "samochód specjalny ze zbiornikiem autopompą i motopompą",
+      "c": "samochód gaśniczy bez zbiornika z motopompą",
+      "d": "samochód gaśniczy ze zbiornikiem z autopompą i motopompą"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 59,
+    "question": "Resuscytacja to:",
+    "options": {
+      "a": "wstrząs powypadkowy",
+      "b": "badanie tętna na tętnicy szyjnej",
+      "c": "zespół czynności ratunkowych",
+      "d": "śmierć kliniczna"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 60,
+    "question": "Do gazów gaśniczych zalicza się:",
+    "options": {
+      "a": "metan",
+      "b": "etan",
+      "c": "azot",
+      "d": "propan - butan"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 61,
+    "question": "Drzwi powinny otwierać się na zewnątrz pomieszczeń, w których może przebywać jednocześnie:",
+    "options": {
+      "a": "więcej niż 50 osób",
+      "b": "nie stawia się wymagań",
+      "c": "więcej niż 10 osób",
+      "d": "50 osób"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 62,
+    "question": "Jaki rodzaj drzewostanu jest najbardziej podatny na rozwój pożaru?",
+    "options": {
+      "a": "łęgowy",
+      "b": "mieszany",
+      "c": "iglasty",
+      "d": "liściasty"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 63,
+    "question": "Symbol SH-10 oznacza:",
+    "options": {
+      "a": "samochód specjalny, podnośnik hydrauliczny o wysięgu 10m.",
+      "b": "samochód ciężki z drabiną mechaniczną 10 m",
+      "c": "samochód specjalny holowniczy o mocy 100KM",
+      "d": "samochód specjalny, podnośnik hydrauliczny o wysokości 10m. i udźwigu 10 ton"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 64,
+    "question": "Wycofanym środkiem gaśniczym z uwagi na ochronę środowiska jest:",
+    "options": {
+      "a": "azot",
+      "b": "CO2",
+      "c": "piana lekka",
+      "d": "halon"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 65,
+    "question": "Tryskacze służą do:",
+    "options": {
+      "a": "oddymiania klatek schodowych",
+      "b": "szybkiego uruchomienia samochodu gaśniczego",
+      "c": "wykrywania pożaru",
+      "d": "gaszenia pożaru"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 66,
+    "question": "W jednostkach PSP jako podstawowy system zabezpieczenia dróg oddechowych stosuje się:",
+    "options": {
+      "a": "aparaty powietrzne podciśnieniowe",
+      "b": "aparaty powietrzne nadciśnieniowe",
+      "c": "aparaty tlenowe",
+      "d": "półmaski filtrujące z pochłaniaczem"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 67,
+    "question": "Pożary metali lekkich zaliczają się do klasy pożarów:",
+    "options": {
+      "a": "B",
+      "b": "D",
+      "c": "A",
+      "d": "F"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 68,
+    "question": "Czego nie wolno gasić wodą?",
+    "options": {
+      "a": "papieru",
+      "b": "węgla",
+      "c": "sodu",
+      "d": "drewna"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 69,
+    "question": "Jaki narząd jest najbardziej wrażliwy na niedotlenienie?",
+    "options": {
+      "a": "serce",
+      "b": "wątroba",
+      "c": "mózg",
+      "d": "nerki"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 70,
+    "question": "Krew tętniczą wypływająca z rany poznamy po:",
+    "options": {
+      "a": "spokojnym wypływie",
+      "b": "ciemnobrunatnej barwie",
+      "c": "jasnoczerwonej barwie",
+      "d": "braku pulsowania strumienia"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 71,
+    "question": "Co oznacza znak gestowy \"Prawa ręka podniesiona w górę\":",
+    "options": {
+      "a": "uwaga",
+      "b": "woda naprzód",
+      "c": "zbiórka zastępu",
+      "d": "woda stój"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 72,
+    "question": "Mostek przejazdowy służy do:",
+    "options": {
+      "a": "zabezpieczenia węży przed uszkodzeniem układanych na ulicach i drogach",
+      "b": "podpierania stropów w zawalonych budynkach",
+      "c": "umożliwienia przejazdu samochodu przez rzekę",
+      "d": "sprawiania drabiny pożarniczej"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 73,
+    "question": "Wytwornica pianowa WP 2/75 służy do wytwarzania piany:",
+    "options": {
+      "a": "ciężkiej",
+      "b": "proszkowej",
+      "c": "średniej",
+      "d": "lekkiej"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 74,
+    "question": "Obowiązująca ustawa o ochronie przeciwpożarowej została uchwalona:",
+    "options": {
+      "a": "24 sierpnia 1991r.",
+      "b": "3 lipca 1980r.",
+      "c": "17 grudnia 2021r.",
+      "d": "3 listopada 1992r."
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 75,
+    "question": "Liczba spienienia to:",
+    "options": {
+      "a": "ciśnienie robocze na nasadzie wytwornicy pianowej",
+      "b": "stosunek objętości wytworzonej piany do objętości wodnego roztworu środka pianotwórczego, z którego ta piana została wytworzona",
+      "c": "liczba pęcherzyków powietrza zawarta w 1 dm3 piany",
+      "d": "stosunek ilości wodnego roztworu środka pianotwórczego do wydajności piany"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 76,
+    "question": "Produkowane obecnie gaśnice śniegowe posiadają zawór :",
+    "options": {
+      "a": "zbijakowy",
+      "b": "kulowy z reduktorem",
+      "c": "szybkootwieralny",
+      "d": "pokrętny"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 77,
+    "question": "Stosując w jednej strefie pożarowej stałe urządzenia wodne gaśnicze strefę tą można powiększyć o:",
+    "options": {
+      "a": "25%",
+      "b": "10%",
+      "c": "100%",
+      "d": "50 %"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 78,
+    "question": "Co oznacza pojęcie \"resuscytacja krążeniowo - oddechowa(RKO)\"?",
+    "options": {
+      "a": "prowadzenie sztucznego oddychania",
+      "b": "prowadzenie sztucznego oddychania i zewnętrznego pośredniego masażu serca",
+      "c": "ułożenie poszkodowanego w pozycji bocznej bezpiecznej",
+      "d": "odsysanie śluzu z górnych dróg oddechowych"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 79,
+    "question": "Pirometrem nazywamy:",
+    "options": {
+      "a": "urządzenie służące do wykrywania substancji toksycznych",
+      "b": "urządzenie służące do zdalnego bezdotykowego pomiaru temperatury",
+      "c": "urządzenie sejsmiczno akustyczne do wykrywania i lokalizacji zasypanych ludzi",
+      "d": "przyrząd do pomiaru stężenia tlenu w pomieszczeniu"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 80,
+    "question": "Prezesem ZG ZOSP RP jest:",
+    "options": {
+      "a": "druh Edward Siarka",
+      "b": "druh Waldemar Pawlak",
+      "c": "druh Piotr Filipek",
+      "d": "druh Leszek Zięba"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 81,
+    "question": "Wigiliowie to:",
+    "options": {
+      "a": "strażacy krakowscy w XV w.",
+      "b": "wojownicy trojańscy gaszący pożary statków",
+      "c": "średniowieczni strażnicy miejscy w Gdańsku",
+      "d": "strażacy w starożytnym Rzymie"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 82,
+    "question": "Czy członkowie OSP mogą wykonywać czynności kontrolno - rozpoznawcze?",
+    "options": {
+      "a": "tak, za zgodą komendanta wojewódzkiego PSP",
+      "b": "nie mogą",
+      "c": "tak, za zgodą komendanta głównego PSP",
+      "d": "tak, po ukończeniu szkolenia naczelników"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 83,
+    "question": "Aby zostać oficerem i uzyskać tytuł magistra inżyniera pożarnictwa należy skończyć:",
+    "options": {
+      "a": "Szkołę Chorążych Pożarnictwa w Krakowie",
+      "b": "Centralną Szkołę PSP w Częstochowie",
+      "c": "Wyższy kurs doskonalenia oficerskiego",
+      "d": "Akademię Pożarniczą w Warszawie"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 84,
+    "question": "Centralnym organem administracji rządowej w sprawach organizacji krajowego systemu ratowniczo-gaśniczego oraz ochrony przeciwpożarowej jest:",
+    "options": {
+      "a": "Minister właściwy do spraw wewnętrznych",
+      "b": "Wojewoda",
+      "c": "Prezes Rady Ministrów",
+      "d": "Komendant Główny PSP"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 85,
+    "question": "Czujnik bezruchu to:",
+    "options": {
+      "a": "Stanowisko Kierowania Komendanta Gminnego",
+      "b": "Sekcja Kontrolno-Gaśnicza Komendy Główne",
+      "c": "Stanowisko Koordynacji Komendanta Gminnego",
+      "d": "Stanowisko Kierowania Komendanta Głównego"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 86,
+    "question": "Do czego służy bezpiecznik elektryczny?",
+    "options": {
+      "a": "do chronienia instalacji przed burzą",
+      "b": "do pomiaru napięcia w sieci domowej",
+      "c": "do wyłączenia dopływu prądu wskutek przeciążenia instalacji elektrycznej",
+      "d": "do zabezpieczenia przed porażeniem prądem"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 87,
+    "question": "Co jaki okres, wg prawa budowlanego, podlega badaniom stanu technicznego instalacja elektryczna w budynkach jednorodzinnych?",
+    "options": {
+      "a": "raz na 5 lat",
+      "b": "raz na rok",
+      "c": "raz na 8 lat",
+      "d": "raz na 2 lata"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 88,
+    "question": "Piana gaśnicza o liczbie spienienia Ls=140, jest to piana :",
+    "options": {
+      "a": "ciężka",
+      "b": "proszkowa",
+      "c": "średnia",
+      "d": "lekka"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 89,
+    "question": "Aparat oddechowy na sprężone powietrze należy do sprzętu:",
+    "options": {
+      "a": "pochłaniającego",
+      "b": "izolującego",
+      "c": "oczyszczającego",
+      "d": "filtrującego"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 90,
+    "question": "27.06.1996 r. ZGZOSP RP ustanowił Medal honorowy.",
+    "options": {
+      "a": "Józefa Tuliszkowskiego",
+      "b": "Zygmunta Hormańskiego",
+      "c": "Wiesława Wody",
+      "d": "Bolesława Chomicza"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 91,
+    "question": "Członkowie OSP dzielą się wg statutu wzorcowego z 12.01.2023 roku na:",
+    "options": {
+      "a": "czynnych, młodzieżowych i seniorów",
+      "b": "zwyczajnych, wspierających i honorowych",
+      "c": "bezstronnych, wspierających i honorowych",
+      "d": "biernych, czynnych, i honorowych"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 92,
+    "question": "Komisja Rewizyjna w OSP jest organem:",
+    "options": {
+      "a": "doradczym naczelnika",
+      "b": "wykonującym ustalenia zarządu",
+      "c": "kontrolnym wchodzącym w skład zarządu",
+      "d": "kontrolnym"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 93,
+    "question": "Symbol W 52 oznacza:",
+    "options": {
+      "a": "wąż ssawny o średnicy 52 cm",
+      "b": "wąż pożarniczy tłoczny o średnicy 52 mm",
+      "c": "wąż pożarniczy tłoczny o grubości 52 mm",
+      "d": "wąż pożarniczy tłoczny o długości 5,2 m"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 94,
+    "question": "Pianę ciężką podajemy przy użyciu:",
+    "options": {
+      "a": "generatora piany",
+      "b": "prądownicy pianowej",
+      "c": "działka proszkowego",
+      "d": "wytwornicy piany"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 95,
+    "question": "Krwotok tętniczy tamujemy opatrunkiem:",
+    "options": {
+      "a": "osłaniającym",
+      "b": "hydrożelowym",
+      "c": "foliowym",
+      "d": "uciskowym"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 96,
+    "question": "Wskaż prawidłowy podział złamań:",
+    "options": {
+      "a": "zamknięte, otwarte",
+      "b": "zamknięte, odłamkowe, proste",
+      "c": "otwarte, skomplikowane, bolesne",
+      "d": "pełne, niepełne, skrętne"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 97,
+    "question": "Pożary grupy „C” to pożary:",
+    "options": {
+      "a": "tłuszczów",
+      "b": "metali lekkich",
+      "c": "gazów palnych",
+      "d": "ciał stałych"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 98,
+    "question": "Zasysacz liniowy służy do:",
+    "options": {
+      "a": "wypompowania wody ze studni",
+      "b": "gaszenia pożarów w zarodku",
+      "c": "wszystkie odpowiedzi są nieprawidłowe",
+      "d": "wypompowania wody z piwnic"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 99,
+    "question": "Przełącznik stosowany w straży pożarnej służy do:",
+    "options": {
+      "a": "rozdzielenia jednej linii W 75 na dwie W 52",
+      "b": "łączenia dwóch linii zasilających W 75 w jedną W 110",
+      "c": "zmniejszenia, zwiększenia średnicy łączonych węży",
+      "d": "podłączenia stojaka hydrantowego do sieci wodociągowej"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 100,
+    "question": "Obrona jest formą działania taktycznego podczas pożaru i dzieli się na:",
+    "options": {
+      "a": "obronę odległą i bliską",
+      "b": "obronę ciągłą",
+      "c": "obronę bierną i czynną",
+      "d": "obronę bliższą i dalszą"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 101,
+    "question": "Rozpoznanie wodne przeprowadza po przybyciu do pożaru:",
+    "options": {
+      "a": "kierowca-mechanik",
+      "b": "rota II z dowódcą",
+      "c": "rota I z dowódca",
+      "d": "rota II"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 102,
+    "question": "Co oznacza, że dane urządzenie jest wykonane w Ex-ie?:",
+    "options": {
+      "a": "urządzenie w wykonaniu przeciwwybuchowym",
+      "b": "może pracować w wysokiej temperaturze",
+      "c": "urządzenie przeznaczone wyłącznie do pracy pod wodą",
+      "d": "nie ma takiego oznaczenia"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 103,
+    "question": "Kto jest obecnie komendantem wojewódzkim PSP woj. Warmińsko-Mazurskiego?:",
+    "options": {
+      "a": "Łukasz Jasiński",
+      "b": "Michał Kamieniecki",
+      "c": "Sergiusz Dłuski",
+      "d": "Bogdan Grzymowicz"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 104,
+    "question": "Co ile lat odbywają się zebrania sprawozdawczo wyborcze w OSP?",
+    "options": {
+      "a": "co pięć",
+      "b": "co rok",
+      "c": "co dwa",
+      "d": "co cztery"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 105,
+    "question": "Podchorążowie to słuchacze :",
+    "options": {
+      "a": "Szkoły Głównej Służby Pożarniczej",
+      "b": "Szkoły Aspirantów PSP",
+      "c": "Akademii Pożarniczej",
+      "d": "Szkoły Podoficerów Pożarnictwa"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 106,
+    "question": "Środki zwilżające są to środki, które:",
+    "options": {
+      "a": "podwyższają temperaturę wrzenia wody",
+      "b": "zmniejszają opory tłoczenia wody",
+      "c": "zwiększają napięcie powierzchniowe wody",
+      "d": "obniżają napięcie powierzchniowe wody"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 107,
+    "question": "Jaka jest minimalna pojemność przeciwpożarowego zbiornika wodnego?",
+    "options": {
+      "a": "30 m3",
+      "b": "75 m3",
+      "c": "50 m3",
+      "d": "100 m3"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 108,
+    "question": "Klapa dymowa to:",
+    "options": {
+      "a": "pokrywa zamontowana w dachu budynku umożliwiająca usunięcie z pomieszczeń dymu i gorących gazów pożarowych",
+      "b": "urządzenie służące do gaszenia cieczy palnych w zbiornikach",
+      "c": "urządzenie służące do zamykania zbiorników z gazami palnymi",
+      "d": "zasuwa odcinająca dopływ powietrza do kotłowni"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 109,
+    "question": "Nad pomieszczeniem zagrożonym wybuchem należy stosować lekki dach o masie nie większej niż:",
+    "options": {
+      "a": "100 kg/m2",
+      "b": "45 kg/m2",
+      "c": "75 kg/m2",
+      "d": "30 kg/m2"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 110,
+    "question": "Jaki stopień ma komendant wojewódzki woj. Warmińsko-Mazurskiego?",
+    "options": {
+      "a": "nadbrygadier",
+      "b": "brygadier",
+      "c": "kapitan",
+      "d": "starszy kapitan"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 111,
+    "question": "Jaki jest najwyższy stopień aspirancki?",
+    "options": {
+      "a": "młodszy kapitan",
+      "b": "starszy aspirant sztabowy",
+      "c": "aspirant sztabowy",
+      "d": "starszy aspirant"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 112,
+    "question": "Zatrzaśnik służy do:",
+    "options": {
+      "a": "szybkiego łączenia węży tłoczonych i zabezpieczenia przed ich samoczynnym rozłączeniem",
+      "b": "blokowania kół samochodu pożarniczego na pochyłości",
+      "c": "zabezpieczenia strażaka przy pracach na wysokości",
+      "d": "łączenia maski z reduktorem aparatu powietrznego wysokociśnieniowego"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 113,
+    "question": "W mięśniu czworogłowym uda znajduje się wbity pręt metalowy pierwsza pomoc polega na:",
+    "options": {
+      "a": "zabezpieczeniu przedmiotu przed przemieszczeniem i opatrzenie rany",
+      "b": "szybkim usunięciu przedmiotu",
+      "c": "zebraniu danych osobowych póki pacjent jest przytomny",
+      "d": "założeniu opaski uciskowej poniżej rany"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 114,
+    "question": "W roku 2023 krakowska straż pożarna obchodziła rocznice utworzenia:",
+    "options": {
+      "a": "145 lat",
+      "b": "150 lat",
+      "c": "100 lat",
+      "d": "135 lat"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 115,
+    "question": "Jaki czynnik decyduje o stopniu zagrożenia pożarowego lasu :",
+    "options": {
+      "a": "wilgotność mchów i porostów oraz poszycia gleby",
+      "b": "temperatura gruntu na głębokości 50 cm",
+      "c": "wilgotność drzew oraz poszycia gleby",
+      "d": "wilgotność ściółki i powietrza"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 116,
+    "question": "Budynki IN to:",
+    "options": {
+      "a": "inwentarskie służące do hodowli inwentarza",
+      "b": "nie ma takiego określenia",
+      "c": "budynki inne niż produkcyjne i magazynowe",
+      "d": "instalacje przemysłowe niskiego ciśnienia"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 117,
+    "question": "Co ile lat zwołuje się zgodnie ze statutem zwyczajny zjazd gminny ZOSP?",
+    "options": {
+      "a": "co 3 lata",
+      "b": "co 2 lata",
+      "c": "co 4 lata",
+      "d": "co 5 lat"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 118,
+    "question": "Postać św. Floriana najczęściej jest przedstawiana z:",
+    "options": {
+      "a": "bosakiem",
+      "b": "prądownicą",
+      "c": "naczyniem",
+      "d": "toporem strażackim"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 119,
+    "question": "Powiatowe zawody Młodzieżowych Drużyn Pożarniczych organizowane są:",
+    "options": {
+      "a": "co 4 lata",
+      "b": "co 3 lata",
+      "c": "co 2 lata",
+      "d": "co rok"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 120,
+    "question": "Smok ssawny służy do:",
+    "options": {
+      "a": "tłoczenia wody na duże odległości",
+      "b": "poboru wody ze zbiornika samochodu",
+      "c": "poboru wody z hydrantu pożarniczego",
+      "d": "poboru wody z rzeki lub stawu"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 121,
+    "question": "Św. Florian zginął śmiercią męczeńską w nurtach rzeki Enns, która płynie:",
+    "options": {
+      "a": "w Austrii",
+      "b": "we Włoszech",
+      "c": "w Niemczech",
+      "d": "w Szwajcarii"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 122,
+    "question": "Każdy strażak kierowany na szkolenie dowódców ochotniczych straży pożarnych musi posiadać:",
+    "options": {
+      "a": "co najmniej 3-letni staż jako strażak ratownik OSP",
+      "b": "ukończone studia wyższe pożarnicze",
+      "c": "co najmniej 7-letni staż jako strażak ratownik OSP",
+      "d": "co najmniej 5-letni staż jako strażak ratownik OSP"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 123,
+    "question": "Do jakiego środka gaśniczego dodaje się środki zwilżające?:",
+    "options": {
+      "a": "wody",
+      "b": "piany gaśniczej",
+      "c": "proszków gaśniczych",
+      "d": "dwutlenku węgla"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 124,
+    "question": "Jednostką operacyjno-techniczną Ochotniczej Straży Pożarnej kieruje jednoosobowo:",
+    "options": {
+      "a": "Komendant",
+      "b": "Skarbnik",
+      "c": "Naczelnik",
+      "d": "Prezes"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 125,
+    "question": "Kierowanie działaniem ratowniczym realizowane jest przez:",
+    "options": {
+      "a": "kilku kierujących w zależności od typu kierowania",
+      "b": "zawsze jednoosobowo",
+      "c": "sztab w przypadku gdy siły przekraczają jedną kompanię",
+      "d": "komisję powołaną przez wójta lub burmistrza"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 126,
+    "question": "Uroczystości strażackie odbywają się według postanowień:",
+    "options": {
+      "a": "kodeksu",
+      "b": "statutu gminy",
+      "c": "regulaminu",
+      "d": "ceremoniału"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 127,
+    "question": "Eksplozymetr służy do:",
+    "options": {
+      "a": "wykrywania promieniowania jonizującego",
+      "b": "pomiaru stężeń gazu i par w powietrzu",
+      "c": "tłumienia fali detonacyjnej",
+      "d": "pomiaru temperatury zapłonu"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 128,
+    "question": "Czy w obiektach kultu religijnego (kościoły, cerkwie) wymagane jest stosowanie znaków ewakuacyjnych?",
+    "options": {
+      "a": "tylko w obiektach drewnianych",
+      "b": "tak, jeżeli powierzchnia użytkowa obiektu przekracza 5 000 m2",
+      "c": "tak",
+      "d": "nie"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 129,
+    "question": "Czy udzielanie pomocy przedlekarskiej należy do obowiązków strażaków ratowników:",
+    "options": {
+      "a": "tak",
+      "b": "nie",
+      "c": "tak, jeżeli posiadają średnie wykształcenie medyczne",
+      "d": "wyłącznie podczas wypadków komunikacyjnych"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 130,
+    "question": "Budynki niskie to:",
+    "options": {
+      "a": "budynki o wysokości powyżej 25 m",
+      "b": "budynki mieszkalne o wysokości do 2 kondygnacji włącznie",
+      "c": "budynki mieszkalne o wysokości do 9 kondygnacji włącznie",
+      "d": "budynki mieszkalne o wysokości do 4 kondygnacji włącznie"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 131,
+    "question": "Jednostką organizacyjną najniższego szczebla w PSP jest:",
+    "options": {
+      "a": "oddział ratowniczy",
+      "b": "zawodowa straż pożarna",
+      "c": "jednostka ratowniczo gaśnicza",
+      "d": "komenda powiatowa PSP"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 132,
+    "question": "Do jakiej grupy zaliczymy pożary cieczy palnych lub materiałów topiących się:",
+    "options": {
+      "a": "grupa F",
+      "b": "grupa B",
+      "c": "grupa C",
+      "d": "grupa A"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 133,
+    "question": "Gaz propan-butan jest szczególnie niebezpieczny ponieważ:",
+    "options": {
+      "a": "jest lżejszy od powietrza",
+      "b": "jest bezbarwny i rozpuszcza się w wodzie",
+      "c": "jest cięższy od powietrza",
+      "d": "rozchodzi się we wszystkich kierunkach"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 134,
+    "question": "Drzwi powinny się otwierać na zewnątrz pomieszczeń, w których może przebywać jednocześnie:",
+    "options": {
+      "a": "nie stawia się wymagań",
+      "b": "więcej niż 50 osób",
+      "c": "co najmniej 20 osób",
+      "d": "50 osób"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 135,
+    "question": "Pożary metali lekkich zalicza się do klasy pożarów:",
+    "options": {
+      "a": "A",
+      "b": "B",
+      "c": "C",
+      "d": "D"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 136,
+    "question": "Pasy przeciwpożarowe w lasach należy utrzymywać w stanie zapewniającym ich użyteczność w okresie:",
+    "options": {
+      "a": "tylko wiosennym i letnim",
+      "b": "tylko wiosennym i jesiennym",
+      "c": "przez cały rok",
+      "d": "tylko podczas suszy"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 137,
+    "question": "Pomieszczenie zagrożone wybuchem w budynkach wielokondygnacyjnych należy sytuować na:",
+    "options": {
+      "a": "najniższej kondygnacji",
+      "b": "najwyższej kondygnacji",
+      "c": "bez znaczenia",
+      "d": "kondygnacji podziemnej"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 138,
+    "question": "Rolka zjazdowa to:",
+    "options": {
+      "a": "element prowadzący wąż na zwijadle",
+      "b": "nazwa sprzętu gaśniczego",
+      "c": "urządzenie do transportu sprzętu ratownictwa technicznego",
+      "d": "jeden z podstawowych przyrządów zjazdowych stosowanych w ratownictwie wysokościowym"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 139,
+    "question": "Pirometrem nazywamy:",
+    "options": {
+      "a": "urządzenie sejsmiczno akustyczne do wykrywania i lokalizacji zasypanych ludzi",
+      "b": "miernik wilgotności ściółki leśnej",
+      "c": "urządzenie służące do zdalnego bezdotykowego pomiaru temperatury",
+      "d": "urządzenie służące do wykrywania substancji toksycznych"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 140,
+    "question": "Jakim symbolem są oznaczone budynki wysokościowe?",
+    "options": {
+      "a": "NW",
+      "b": "WY",
+      "c": "SW",
+      "d": "WW"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 141,
+    "question": "Co określa zasady organizacji MDP?",
+    "options": {
+      "a": "ustawa",
+      "b": "regulamin organizacyjny MDP zatwierdzony przez ZG ZOSPRP",
+      "c": "rozporządzenie Ministra Edukacji",
+      "d": "statut"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 142,
+    "question": "Czy blaszane pokrycie dachu może być elementem instalacji odgromowej?",
+    "options": {
+      "a": "Nie, chyba że dach jest uziemiony",
+      "b": "Nie",
+      "c": "Tak, ale tylko dla obiektów rolniczych",
+      "d": "Tak"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 143,
+    "question": "Obowiązująca ustawa o ochotniczych strażach pożarnych została uchwalona",
+    "options": {
+      "a": "24.08.1991r.",
+      "b": "17.12.2021r.",
+      "c": "10.04.1989r.",
+      "d": "01.01.2022r."
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 144,
+    "question": "W Polsce przyjęty jest podział na następujące grupy pożarów:",
+    "options": {
+      "a": "A, B, C, D, E",
+      "b": "A, B, C, F",
+      "c": "A, B, C, D, E, F",
+      "d": "A, B, C, D, F"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 145,
+    "question": "Według przepisów techniczno-budowlanych symbol PM oznacza:",
+    "options": {
+      "a": "budynki produkcyjne i magazynowe",
+      "b": "pomieszczenia medyczne",
+      "c": "budynki mieszkalne",
+      "d": "użyteczności publicznej i zamieszkania zbiorowego"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 146,
+    "question": "Jakie grupy pożarów można gasić hydronetką wodną?",
+    "options": {
+      "a": "D",
+      "b": "A",
+      "c": "F",
+      "d": "B"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 147,
+    "question": "Co to była Militia Vigilum?",
+    "options": {
+      "a": "Oddział straży miejskiej w średniowiecznym Krakowie",
+      "b": "Formacja wojskowa w Starożytnym Rzymie wyspecjalizowana w gaszeniu pożarów",
+      "c": "Formacja wojskowa do zapobiegania pożarom",
+      "d": "Formacja wojskowa wyspecjalizowana do wykrywania i gaszenia pożarów"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 148,
+    "question": "Palący się olej na patelni gasimy?",
+    "options": {
+      "a": "Gaśnicą wodną mgłową",
+      "b": "Solą kuchenną",
+      "c": "Wodą",
+      "d": "Gaśnicą do pożarów grupy F"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 149,
+    "question": "Co oznacza skrót ZOP ZOSP RP ?",
+    "options": {
+      "a": "Zarząd Oddziału Powiatowego Związku Ochotniczych Straży Pożarnych Rzeczypospolitej Polskiej",
+      "b": "Zarząd Ochotniczy Powiatu Związku Ochotniczych Straży Pożarnych Rzeczypospolitej Polskiej",
+      "c": "Zarząd Operacyjno Powiatowy Związku Ochotniczych Straży Pożarnych Rzeczypospolitej Polskiej",
+      "d": "Związek Oddziałów Powiatowych Straży Pożarnych RP"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 150,
+    "question": "U nieprzytomnej ofiary wypadku akcję reanimacyjną należy prowadzić:",
+    "options": {
+      "a": "według uznania ratownika",
+      "b": "do chwili przybycia karetki pogotowia",
+      "c": "przez co najmniej 30min",
+      "d": "przez maksymalnie 10 minut"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 151,
+    "question": "Gdzie sprawdzamy tętno u dorosłych poszkodowanych?",
+    "options": {
+      "a": "na tętnicach promieniowych",
+      "b": "wyłącznie na tętnicy udowej",
+      "c": "odpowiedzi a i b prawidłowe",
+      "d": "na tętnicach szyjnych"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 152,
+    "question": "Za pierwsze przepisy przeciwpożarowe w Polsce uważa się wydanie Uchwały Rady Miejskiej Krakowa tzw. „porządki ogniowe” – było to w:",
+    "options": {
+      "a": "XIII w",
+      "b": "XIV w",
+      "c": "XVI w",
+      "d": "XV w"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 153,
+    "question": "Czasopismem wydawanym przez Komendę Główną Państwowej Straży Pożarnej jest:",
+    "options": {
+      "a": "„Ochrona przeciwpożarowa”",
+      "b": "„W akcji”",
+      "c": "„Strażak”",
+      "d": "„Przegląd Pożarniczy”"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 154,
+    "question": "Do ograniczenia pożaru kominów służy:",
+    "options": {
+      "a": "sito kominowe",
+      "b": "koc gaśniczy",
+      "c": "prądownica mgłowa",
+      "d": "gaśnica kominowa"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 155,
+    "question": "Minimalna ilość masy środka gaśniczego w gaśnicy umieszczonej w budynku powinna wynosić:",
+    "options": {
+      "a": "1 kg (lub 1 dm3)",
+      "b": "6 kg (lub 6 dm3)",
+      "c": "4 kg (lub 4 dm3)",
+      "d": "2 kg (lub 3 dm3)"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 156,
+    "question": "Skrót DGW oznacza:",
+    "options": {
+      "a": "dozownik gaśniczy-wodny",
+      "b": "dolną granicę wybuchowości par cieczy palnych lub płynów w mieszaninie z powietrzem",
+      "c": "dyżurnego głównego stanowiska kierowania",
+      "d": "duży górny wentylator"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 157,
+    "question": "Na jakiej wysokości od poziomu podłogi umieszcza się zawory hydrantowe w budynkach:",
+    "options": {
+      "a": "1,35 m",
+      "b": "1,25 m",
+      "c": "1,0 m",
+      "d": "1,50 m"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 158,
+    "question": "Opatrunek hydrożelowy stosujemy:",
+    "options": {
+      "a": "przy hiperwentylacji",
+      "b": "przy oparzeniach",
+      "c": "przy krwotokach",
+      "d": "przy złamaniach otwartych"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 159,
+    "question": "Neutralizacja to:",
+    "options": {
+      "a": "Zobojętnienie substancji niebezpiecznej",
+      "b": "Gaszenie palącej się substancji chemicznej",
+      "c": "Proces magazynowania substancji niebezpiecznej w strażach pożarnych",
+      "d": "Wietrzenie pomieszczeń po zadymieniu"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 160,
+    "question": "Strefa pożarowa to:",
+    "options": {
+      "a": "Obszar wokół hydrantu zewnętrznego",
+      "b": "Powierzchnia objęta pożarem",
+      "c": "Teren prowadzenia działań ratowniczo – gaśniczych",
+      "d": "Wydzielone pożarowo pomieszczenie lub część obiektu"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 161,
+    "question": "Sorbent to:",
+    "options": {
+      "a": "substancja używana do zbierania np. oleju z powierzchni jezdni lub wody",
+      "b": "proszek do gaszenia pożarów grupy D",
+      "c": "środek pianotwórczy",
+      "d": "preparat do czyszczenia zbiorników przeciwpożarowych"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 162,
+    "question": "Co oznacza skrót ZOSP RP?",
+    "options": {
+      "a": "Związek Ochotniczych Straży Pożarnych Rzeczypospolitej Polskiej",
+      "b": "Zespół Operacyjny Straży Pożarnej RP",
+      "c": "Zarząd Ochotniczej Straży Przybrzeżnej Rzeczypospolitej Polskiej",
+      "d": "Zawody Ochotniczych Straży Pożarnych Rzeczypospolitej Polskiej"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 163,
+    "question": "Kurtyna wodna ma na celu:",
+    "options": {
+      "a": "podawanie zwartego prądu wody",
+      "b": "zasilanie zbiornika samochodu gaśniczego",
+      "c": "wytwarzania zasłony wodnej ograniczającej rozprzestrzenianie się ognia i promieniowania cieplnego",
+      "d": "podawanie środka gaśniczego w natarciu"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 164,
+    "question": "Jak nazywa się urządzenie do podawania wody w konkurencji rozwinięcia bojowe, którym napełnia się urządzenie nalewak:",
+    "options": {
+      "a": "hydropult",
+      "b": "motopompa",
+      "c": "gaśnica",
+      "d": "hydronetka"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 165,
+    "question": "Podaj nazwę przedmiotu przenoszonego i przekazywanego przez wszystkich zawodników w konkurencji bieg sztafetowy 400 m z przeszkodami rozgrywanej według regulaminu Młodzieżowych Zawodów Sportowo-Pożarniczej:",
+    "options": {
+      "a": "sikawka",
+      "b": "prądownica",
+      "c": "pałeczka",
+      "d": "toporek"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 166,
+    "question": "Podaj ile zawodników może wziąć udział w konkurencji bieg sztafetowy 400 m z przeszkodami rozgrywanej według regulaminu Młodzieżowych Zawodów Sportowo-Pożarniczej?",
+    "options": {
+      "a": "7 osób",
+      "b": "9 osób",
+      "c": "10 osób",
+      "d": "8 osób"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 167,
+    "question": "W konkurencji ćwiczenie pożarnicze rozgrywanej według regulaminu Młodzieżowych Zawodów Sportowo-Pożarniczej w sprawianiu linii wężowej wykorzystane są węże tłoczne o długości:",
+    "options": {
+      "a": "15 m",
+      "b": "20 m",
+      "c": "19 m",
+      "d": "10 m"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 168,
+    "question": "W konkurencji ćwiczenie pożarnicze rozgrywanej według regulaminu Młodzieżowych Zawodów Sportowo-Pożarniczej zawodnik posiadający oznaczenie numeru startowego 1 na białym tle to:",
+    "options": {
+      "a": "szef drużyny",
+      "b": "dowódca drużyny",
+      "c": "kapitan drużyny",
+      "d": "mechanik"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 169,
+    "question": "Podaj który sprzęt nie jest używany do odłożenia na stanowisku przyrządów i armatur w konkurencji rozwinięcie bojowe rozgrywanej według regulaminu Młodzieżowych Zawodów Sportowo-Pożarniczej?",
+    "options": {
+      "a": "smok ssawny",
+      "b": "prądownica pianowa",
+      "c": "zbieracz",
+      "d": "rozdzielacz"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 170,
+    "question": "Podaj jaki sprzęt jest ustawiony na 9 odcinku w konkurencji bieg sztafetowy 400 m z przeszkodami rozgrywanej według regulaminu Młodzieżowych Zawodów Sportowo-Pożarniczej?",
+    "options": {
+      "a": "rozdzielacz, 2 odc. węża W-52, prądownica",
+      "b": "rozdzielacz, 2 odc. węża W-52",
+      "c": "gaśnica i 1 odc. węża W-52",
+      "d": "rozdzielacz, 1 odc. węża W-52, prądownica"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 171,
+    "question": "Podaj z ilu odcinków węża sprawiana jest linia wężowa na pierwszym odcinku w konkurencji rozwinięcie bojowe rozgrywanej według regulaminu Młodzieżowych Zawodów Sportowo-Pożarniczej?",
+    "options": {
+      "a": "3 odc. węża W-52",
+      "b": "2 odc. węża W-75, 2 odc. węża W-52",
+      "c": "2 odc. węża W-75, 4 odc. węża W-52",
+      "d": "4 odc. węża W-52"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 172,
+    "question": "Podaj jaki sprzęt jest ustawiony na 3 odcinku w konkurencji bieg sztafetowy 400 m z przeszkodami rozgrywanej według regulaminu Młodzieżowych Zawodów Sportowo-Pożarniczej?",
+    "options": {
+      "a": "1 odc. węża W-52, prądownica",
+      "b": "1 odc. węża W-52, rozdzielacz",
+      "c": "płotek lekkoatletyczny",
+      "d": "1 odc. węża W-52, podest"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 173,
+    "question": "Którzy zawodnicy mogą wyprzedzić dowódcę drużyny na pierwszym odcinku w konkurencji rozwinięcie bojowe rozgrywanej według regulaminu Młodzieżowych Zawodów Sportowo-Pożarniczej?",
+    "options": {
+      "a": "zawodnicy o numerach 2-5",
+      "b": "żadni zawodnicy",
+      "c": "tylko zawodnicy nr 6 i 7",
+      "d": "każdy zawodnik"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 174,
+    "question": "Podaj w jaki sposób są podawane komendy „woda naprzód” w konkurencji ćwiczenie bojowe zgodnie z regulaminem Zawodów Sportowo-Pożarniczych OSP:",
+    "options": {
+      "a": "gwizdkiem",
+      "b": "krzykiem",
+      "c": "słownie",
+      "d": "ruchem ręki"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 175,
+    "question": "Podaj który zawodnik nie bierze udziału w konkurencji sztafeta pożarnicza zgodnie z regulaminem Zawodów Sportowo-Pożarniczych OSP:",
+    "options": {
+      "a": "mechanik",
+      "b": "dowódca",
+      "c": "osoba wyznaczona przez dowódcę",
+      "d": "przodownik roty II"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 176,
+    "question": "Czy dowódca drużyny może zabezpieczać linię ssawną w zbiorniku wodnym w konkurencji ćwiczenie bojowe zgodnie z regulaminem Zawodów Sportowo-Pożarniczych OSP:",
+    "options": {
+      "a": "do czasu zassania wody tak",
+      "b": "tylko przy braku mechanika",
+      "c": "nie",
+      "d": "tak"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 177,
+    "question": "Czy zawodnik może przejąć prądownice przed strefą zmian w konkurencji sztafeta pożarnicza zgodnie z regulaminem Zawodów Sportowo-Pożarniczych OSP:",
+    "options": {
+      "a": "nie",
+      "b": "tak, jeżeli zawodnik przyjmujący jest przed strefą zmian",
+      "c": "tak",
+      "d": "tak, w przypadku upadku"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 178,
+    "question": "Czy dowódca drużyny może obsługiwać rozdzielacz w konkurencji ćwiczenie bojowe zgodnie z regulaminem Zawodów Sportowo-Pożarniczych OSP:",
+    "options": {
+      "a": "tak",
+      "b": "do czasu przybycia rozdzielaczowego tak",
+      "c": "nie",
+      "d": "tylko na końcu konkurencji"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 179,
+    "question": "Do czego służy zbieracz wody 2x75/110 ?",
+    "options": {
+      "a": "do połączenia dwóch linii tłocznych W-110 w jedną W-220",
+      "b": "do połączenia dwóch linii ssawnych W-75 w jedną W-110",
+      "c": "do połączenia dwóch linii tłocznych W-75 w jedną W-110",
+      "d": "do rozdzielenia linii W-110 na dwie W-75"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 180,
+    "question": "Zabezpieczeniem smoka ssawnego przed utonięciem jest:",
+    "options": {
+      "a": "styropian znajdujący się w smoku",
+      "b": "kapok",
+      "c": "pływak",
+      "d": "linka strażacka bez pływaka"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 181,
+    "question": "Do jakiej grupy sprzętu zaliczamy topór ciężki:",
+    "options": {
+      "a": "burzący",
+      "b": "ratownictwa medycznego",
+      "c": "podstawowy",
+      "d": "gaśniczy"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 182,
+    "question": "Co oznacza sformułowanie – narzędzie „combi”:",
+    "options": {
+      "a": "połączenie w jednym narzędziu cech węży tłocznych i ssawnych",
+      "b": "połączenie w jednym narzędziu cech nożyc i rozpieracza",
+      "c": "połączenie w jednym narzędziu cech wytwornicy i prądownicy pianowej",
+      "d": "połączenie funkcji pompy szlamowej i agregatu"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 183,
+    "question": "W jakiej minimalnej odległości od lasu można rozpalać ognisko:",
+    "options": {
+      "a": "150 m",
+      "b": "100 m",
+      "c": "50 m",
+      "d": "30 m"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 184,
+    "question": "Litera „L” w symbolu samochodu pożarniczego SLRR oznacza, że jest to samochód:",
+    "options": {
+      "a": "specjalistyczny do prowadzenia działań ratowniczych w lesie",
+      "b": "typu lekkiego",
+      "c": "do przewozu ludzi (pojazd osobowy)",
+      "d": "z drabiną mechaniczną"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 185,
+    "question": "Centralne Muzeum Pożarnictwa znajduje się:",
+    "options": {
+      "a": "w Warszawie",
+      "b": "w Częstochowie",
+      "c": "w Mysłowicach",
+      "d": "w Krakowie"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 186,
+    "question": "Pododdział liczący od 3 do 6 ratowników w tym dowódca, wyposażony w pojazd przystosowany do realizacji zadania ratowniczego to:",
+    "options": {
+      "a": "sekcja",
+      "b": "rota",
+      "c": "pluton",
+      "d": "zastęp"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 187,
+    "question": "Ile razy w roku właściciel budynku mieszkalnego ma obowiązek usuwania zanieczyszczenia z przewodu dymowego od palenisk opalanych paliwem gazowym (gaz ziemny, gaz propan butan):",
+    "options": {
+      "a": "raz w roku na początku sezonu grzewczego",
+      "b": "co najmniej 1 raz w miesiącu",
+      "c": "co najmniej 2 razy",
+      "d": "co najmniej 4 razy"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 188,
+    "question": "Co oznacza skrót SKKM:",
+    "options": {
+      "a": "Służba Kryzysowa Komendy Miejskiej",
+      "b": "Stanowisko Kontroli Komendanta Miejskiego",
+      "c": "Stanowisko Kierowania Komendanta Miejskiego",
+      "d": "Stanowisko Koordynacji Komendanta Miejskiego"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 189,
+    "question": "Co oznacza skrót SKKW:",
+    "options": {
+      "a": "Stanowisko Kierowania Komendanta Wojewódzkiego",
+      "b": "Stanowisko Koordynacji Komendanta Wojewódzkiego",
+      "c": "Sekcja Kontroli Komendy Wojewódzkiej",
+      "d": "Stanowisko Kontroli Komendanta Wojewódzkiego"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 190,
+    "question": "Czy konieczne jest zapewnienie drogi pożarowej do budynku mieszkalnego ZL IV:",
+    "options": {
+      "a": "tak, dla budynków niskich i średniowysokich",
+      "b": "tak jeżeli odległość budynku od drogi publicznej jest większa niż 20 m",
+      "c": "nie",
+      "d": "tak"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 191,
+    "question": "Instrukcja Bezpieczeństwa Pożarowego obiektu podlega aktualizacji:",
+    "options": {
+      "a": "co 5 lat przy przeglądzie budowlanym",
+      "b": "co najmniej raz na dwa lata, a także po takich zmianach sposobu użytkowania obiektu lub procesu technologicznego, które wpływają na zmianę warunków ochrony przeciwpożarowej",
+      "c": "raz w roku a także po zmianie właściciela obiektu",
+      "d": "raz sporządzona i zatwierdzona nie wymaga aktualizacji"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 192,
+    "question": "Symbol SLRR oznacza pojazd:",
+    "options": {
+      "a": "lekki samochód ratownictwa technicznego",
+      "b": "średni samochód ratownictwa drogowego",
+      "c": "lekki samochód rozpoznawczo ratowniczy",
+      "d": "lekki samochód ratownictwa taktycznego"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 193,
+    "question": "Instalacje gazowe w budynkach oznaczone są kolorem:",
+    "options": {
+      "a": "srebrnym",
+      "b": "niebieskim",
+      "c": "czerwonym",
+      "d": "żółtym"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 194,
+    "question": "Częstym powikłaniem masażu serca u osoby z zatrzymaniem krążenia i oddechu jest:",
+    "options": {
+      "a": "złamanie żeber",
+      "b": "odma opłucnowa lewostronna",
+      "c": "zaburzenie rytmu serca",
+      "d": "uraz kręgosłupa"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 195,
+    "question": "Wyciek płynu mózgowo-rdzeniowego i/lub krwawienie z uszu u poszkodowanego po urazie:",
+    "options": {
+      "a": "wymaga założenia jałowego tamponu do ucha",
+      "b": "świadczy wyłącznie o uszkodzeniu małżowiny usznej",
+      "c": "świadczyć może o złamaniu podstawy czaszki",
+      "d": "grozi rozwinięciem wstrząsu"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 196,
+    "question": "do analizy wartości rozkładu temperatur w strefie pożarowej, straż pożarna wykorzystuje:",
+    "options": {
+      "a": "noktowizory",
+      "b": "eksplozymetry",
+      "c": "pirometry",
+      "d": "kamery termowizyjne"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 197,
+    "question": "Co to jest rozgorzenie:",
+    "options": {
+      "a": "szybkie przejście pożaru w fazę końcową (wypalenia materiału)",
+      "b": "nasilenie procesów spalania z przejściem w spalanie powierzchniowo-przestrzenne",
+      "c": "zapłon gazów pożarowych po gwałtownym otwarciu drzwi",
+      "d": "przejście ze spalania powierzchniowego w spalanie głębszych warstw materiału"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 198,
+    "question": "Budynki zaliczane do kategorii ZL V to:",
+    "options": {
+      "a": "budynek jednorodzinny",
+      "b": "szkoła podstawowa, teatr",
+      "c": "dom pomocy społecznej, przedszkola",
+      "d": "hotel, bursa, akademik"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 199,
+    "question": "Do Krajowego Systemu Ratowniczo Gaśniczego może zostać włączona jednostka, która posiada:",
+    "options": {
+      "a": "dwie motopompy M 8/8",
+      "b": "tylko lekki samochód gaśniczy",
+      "c": "co najmniej dwa średnie lub jeden średni i jeden ciężki samochód ratowniczo gaśniczy",
+      "d": "jeden średni lub ciężki samochód ratowniczo gaśniczy"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 200,
+    "question": "Odległość hydrantu zewnętrznego od ścian budynku powinna wynosić:",
+    "options": {
+      "a": "co najmniej 5 m",
+      "b": "co najmniej 1 m",
+      "c": "co najmniej 10 m",
+      "d": "co najmniej 2 m"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 201,
+    "question": "Ile jest kategorii zagrożenia ludzi ZL:",
+    "options": {
+      "a": "3",
+      "b": "5",
+      "c": "7",
+      "d": "4"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 202,
+    "question": "W którym roku nastąpiło utworzenie Głównego Związku Straży Pożarnych Rzeczypospolitej Polskiej?",
+    "options": {
+      "a": "1921",
+      "b": "1928",
+      "c": "1918",
+      "d": "1935"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 203,
+    "question": "W którym roku nastąpiło utworzenie Związku Ochotniczych Straży Pożarnych Rzeczypospolitej Polskiej?",
+    "options": {
+      "a": "1992",
+      "b": "1939",
+      "c": "1921",
+      "d": "1956"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 204,
+    "question": "Ile jest stopni zagrożenia pożarowego lasu?",
+    "options": {
+      "a": "5",
+      "b": "4",
+      "c": "3",
+      "d": "2"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 205,
+    "question": "Stosując regułę „dziewiątek” poparzenie obejmujące całe obydwie kończyny dolne u osoby dorosłej obejmuje:",
+    "options": {
+      "a": "18 % powierzchni całkowitej ciała",
+      "b": "36% powierzchni całkowitej ciała",
+      "c": "9 % powierzchni całkowitej ciała",
+      "d": "27% powierzchni całkowitej ciała"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 206,
+    "question": "Dekontaminacja to:",
+    "options": {
+      "a": "proces zatrzymywania związków chemicznych",
+      "b": "neutralizacja gazów palnych w pomieszczeniu",
+      "c": "proces czyszczenia odzieży i sprzętu po akcji ratownictwa chemicznego",
+      "d": "proces pochłaniania związków chemicznych przez sorbenty"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 207,
+    "question": "W hydraulicznych narzędziach ratowniczych podczas pracy olej (ciecz robocza) ma ciśnienie:",
+    "options": {
+      "a": "200 – 250 atmosfer",
+      "b": "470 - 510 atmosfer",
+      "c": "630 – 720 atmosfer",
+      "d": "100 - 150 atmosfer"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 208,
+    "question": "Obowiązujące miano określające gęstość obciążenia ogniowego to:",
+    "options": {
+      "a": "kg/m2",
+      "b": "kW/m3",
+      "c": "MJ/m2",
+      "d": "kcal/kg"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 209,
+    "question": "Medal Honorowy im. Bolesława Chomicza nadawany jest przez:",
+    "options": {
+      "a": "Komendanta Głównego PSP",
+      "b": "Prezydium Zarządu Głównego ZOSP RP",
+      "c": "Ministra Spraw Wewnętrznych i Administracji",
+      "d": "Prezydium Zarządu Oddziału Wojewódzkiego ZOSP RP"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 210,
+    "question": "Piroliza występująca przy spalaniu ciał stałych to:",
+    "options": {
+      "a": "gwałtowne utlenianie cieczy palnej",
+      "b": "termiczny rozkład ciała stałego na czynniki lotne",
+      "c": "proces zapalania produktów stałych",
+      "d": "łączenie się produktów lotnych z tlenem"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 211,
+    "question": "W Warszawie przy ul. Podchorążych ma swoją siedzibę:",
+    "options": {
+      "a": "Akademia Pożarnicza",
+      "b": "Centrum Zarządzania Kryzysowego Państwa",
+      "c": "Komenda Główna PSP",
+      "d": "Zarząd Główny ZOSP RP"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 212,
+    "question": "Zbiorniki samochodowe na gaz propan butan są napełniane:",
+    "options": {
+      "a": "do 95 % ich pojemności",
+      "b": "do 80 % ich pojemności",
+      "c": "do 70 % ich pojemności",
+      "d": "do 60 % ich pojemności"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 213,
+    "question": "Dźwiękowe systemy ostrzegawcze należy stosować w salach sportowych o liczbie miejsc powyżej:",
+    "options": {
+      "a": "1000",
+      "b": "1500",
+      "c": "500",
+      "d": "300"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 214,
+    "question": "Gotowość bojowa OSP jest to:",
+    "options": {
+      "a": "zdolność do podjęcia działań interwencyjnych w określonym czasie przez zespół ratowników",
+      "b": "stan zespołu ratowników po zajęciu miejsc w samochodzie bojowym i zgłoszeniu gotowości do wyjazdu",
+      "c": "zebranie się strażaków w strażnicy po ogłoszeniu alarmu i przybyciu do niej odpowiedniej liczby strażaków, w tym kierowcy i dowódcy",
+      "d": "posiadanie sprawnego samochodu pożarniczego i pełnego stanu paliwa"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 215,
+    "question": "Chemiczne działanie proszków gaśniczych na strefę płomieniową pożaru polegające na wychwytywaniu nadmiaru energii wolnych rodników oraz nasyceniu ich niezrównoważonych wiązań chemicznych to:",
+    "options": {
+      "a": "inwersja",
+      "b": "inhalacja",
+      "c": "inhibicja",
+      "d": "sublimacja"
+    },
+    "correct_answer": "c"
+  },
+  {
+    "id": 216,
+    "question": "Klasa odporności ogniowej dotyczy:",
+    "options": {
+      "a": "strefy pożarowej",
+      "b": "elementów budynku",
+      "c": "oddzielań przeciwpożarowych budynku",
+      "d": "budynku"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 217,
+    "question": "Stacja paliw może być zlokalizowana od lasu w odległości:",
+    "options": {
+      "a": "10 m",
+      "b": "50 m",
+      "c": "30 m",
+      "d": "20 m"
+    },
+    "correct_answer": "d"
+  },
+  {
+    "id": 218,
+    "question": "W stałych urządzeniach gaśniczych tryskaczowych, środkiem gaśniczym jest:",
+    "options": {
+      "a": "woda",
+      "b": "piana",
+      "c": "proszek gaśniczy",
+      "d": "piana i woda"
+    },
+    "correct_answer": "a"
+  },
+  {
+    "id": 219,
+    "question": "Do czego służy klapa dymowa:",
+    "options": {
+      "a": "do nawiewu świeżego powietrza do piwnicy",
+      "b": "do odprowadzania dymu i wysokiej temperatury w czasie pożaru",
+      "c": "do ograniczania rozprzestrzeniania się dymu",
+      "d": "do zapobiegania rozprzestrzeniania się ognia w przewodach wentylacyjnych"
+    },
+    "correct_answer": "b"
+  },
+  {
+    "id": 220,
+    "question": "Do samochodów średnich pożarniczych zaliczamy pojazdy o masie:",
+    "options": {
+      "a": "do 3,5 tony",
+      "b": "od 12 do 20 ton",
+      "c": "od 7,5 do 16 ton",
+      "d": "od 15 do 18 ton"
+    },
+    "correct_answer": "c"
   }
 ]
