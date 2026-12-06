@@ -20,7 +20,7 @@ function App() {
     const [wylosowanePytania] = useState(() => {
         return [...pytania]
             .sort(() => Math.random() - 0.5)
-            .slice(0, 3);
+            .slice(0, 40);
     });
 
 
